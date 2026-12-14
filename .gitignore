@@ -1,0 +1,178 @@
+# =============================================================================
+# Project upload policy
+# -----------------------------------------------------------------------------
+# Keep source, formal documentation, dependency declarations and project rules.
+# The rules below target generated, local-only, sensitive or not-yet-approved
+# files. Do not replace these with broad patterns such as "src/" or "data/".
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Local-only source collections and reference material
+# -----------------------------------------------------------------------------
+/tests/
+/交流图/
+/案例代码/
+/智能体训练/
+
+# -----------------------------------------------------------------------------
+# Training runs, logs and generated results
+# -----------------------------------------------------------------------------
+/outputs/
+/runs/
+/logs/
+/tensorboard/
+/lightning_logs/
+/mlruns/
+/wandb/
+*.log
+*.tfevents.*
+events.out.tfevents.*
+*.tensorboard
+
+# Generated model/checkpoint directories. Existing project checkpoints are under
+# /outputs/; do not apply blanket model-extension rules elsewhere without review.
+/checkpoints/
+
+# -----------------------------------------------------------------------------
+# Python bytecode, packaging and test/build caches
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.py,cover
+*.egg-info/
+.eggs/
+/build/
+/dist/
+/wheels/
+*.egg
+*.whl
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+junit.xml
+pytest-report.xml
+.ipynb_checkpoints/
+
+# -----------------------------------------------------------------------------
+# Virtual environments and installed dependency trees
+# -----------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+.conda/
+conda-meta/
+pip-wheel-metadata/
+node_modules/
+
+# -----------------------------------------------------------------------------
+# IDE and operating-system metadata
+# -----------------------------------------------------------------------------
+.idea/
+.vscode/
+.vs/
+.settings/
+.project
+.classpath
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------------------------------------------------------
+# Temporary editor, shell and profiling files
+# -----------------------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.pid
+*.pid.lock
+*.prof
+.cache/
+/tmp/
+/temp/
+
+# Accidental zero-byte files currently found at the repository root.
+# They remain on disk; these rules only prevent them from being uploaded.
+/$null
+/2.4'
+
+# -----------------------------------------------------------------------------
+# Environment files and credentials
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+id_rsa
+id_ed25519
+*.ppk
+.netrc
+.npmrc
+.pypirc
+secrets.json
+credentials.json
+service-account*.json
+*.kdbx
+
+# -----------------------------------------------------------------------------
+# Data pending redistribution/privacy confirmation
+# -----------------------------------------------------------------------------
+# The data directory itself remains versionable so documentation, schemas and
+# intentionally approved small examples can still be uploaded.
+/data/**/*.csv
+/data/**/*.tsv
+/data/**/*.xls
+/data/**/*.xlsx
+/data/**/*.parquet
+/data/**/*.feather
+/data/**/*.h5
+/data/**/*.hdf5
+/data/**/*.npz
+/data/**/*.npy
+/data/**/*.sqlite
+/data/**/*.db
+
+# Keep data documentation, schemas, placeholders and directory markers visible.
+!/data/**/README.md
+!/data/**/README.txt
+!/data/**/*.schema.json
+!/data/**/*.schema.yaml
+!/data/**/*.schema.yml
+!/data/**/.gitkeep
