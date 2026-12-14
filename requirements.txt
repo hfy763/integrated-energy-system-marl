@@ -1,0 +1,8 @@
+# CUDA 12.0 NVIDIA driver + Python 3.11 server environment.
+--extra-index-url https://download.pytorch.org/whl/cu118
+numpy==1.26.4
+protobuf>=6.33.6,<8
+tensorboard>=2.22,<3
+torch==2.4.1+cu118
+matplotlib>=3.11,<4
+pytest>=9.0,<10
