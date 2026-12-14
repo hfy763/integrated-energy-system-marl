@@ -176,3 +176,7 @@ service-account*.json
 !/data/**/*.schema.yaml
 !/data/**/*.schema.yml
 !/data/**/.gitkeep
+!/data/building_data/
+!/data/building_data/**
+!/data/weather/
+!/data/weather/**
